@@ -698,7 +698,7 @@ Note: because Article and Regulation numbers are not reassigned when Regulations
     - A7g+1) [EXAMPLE] Examples of incidents that could grant a competitor an extra attempt due to inexperience: improperly starting or stopping the timer, going over inspection time due to misunderstanding how to start a solve, or other procedural time penalties.
     - A7g+2) [CLARIFICATION] Individual penalties cannot be waived. A full extra attempt must be granted.
     - A7g+3) [RECOMMENDATION] The WCA Delegate should use stronger discretion when granting more than one extra attempt to the same competitor, especially for the same type of incident.
-    - A7g+4) [CLARIFICATION] A competitor may be considered inexperienced if they are a new competitor, it is their first time competing in a specific event, if it is their first time competing with a specific type of timer hardware, or they have not competed in a specific event for a significant period of time. The inexperience must be related to the incident.
+    - A7g+4) [CLARIFICATION] A competitor may be considered inexperienced if they are a new competitor, it is their first time competing in a specific event, it is their first time competing with a specific type of timer hardware or mode of operation, or they have not competed in a specific event for a significant period of time. The inexperience must be related to the incident.
 
 
 ## <article-B><blindfolded><blindfoldedsolving> Article B: Blindfolded Solving
