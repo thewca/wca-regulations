@@ -377,7 +377,7 @@ Note: because Article and Regulation numbers are not reassigned when Regulations
     - 9m2) Rounds with 15 or fewer competitors must have at most one subsequent round.
     - 9m3) Rounds with 7 or fewer competitors must not have subsequent rounds.
     - 9m4) For Dual Rounds these requirements apply to both rounds and the second round is considered a subsequent round.
-    -9m4+1) [EXAMPLE] If 7 competitors participate in the first round of planned Dual Rounds for an event, the second round must be cancelled. Although registered competitors not participating in the first round would have been eligible to participate in the second round (see Regulation 9v5), it is not possible for the second round to take place due to the application of Regulation 9m1 to the first round.
+    - 9m4+1) [EXAMPLE] If 7 competitors participate in the first round of planned Dual Rounds for an event, the second round must be cancelled. Although registered competitors not participating in the first round would have been eligible to participate in the second round (see [Regulation 9v5](regulations:regulation:9v5)), it is not possible for the second round to take place due to the application of [Regulation 9m1](regulations:regulation:9m1) to the first round.
     - 9m4+2) [EXAMPLE] If 14 competitors participate in the first round of Dual Rounds for an event, and 16 competitors participate in the second round, it is not possible for a third round to take place due to the application of Regulation 9m2 to the first round.
 - 9o) For the purposes of counting the number of rounds per event:
     - 9o1) Cutoff Rounds count as one round.
